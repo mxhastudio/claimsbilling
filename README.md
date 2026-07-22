@@ -1,16 +1,24 @@
-# React + Vite
+# ClaimsBilling
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern marketing website for a medical billing services business, built to showcase services, build trust, and convert visitors into leads through a free billing audit offer.
 
-Currently, two official plugins are available:
+## Live Demo
+https://medbill-orpin.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- Multi-page navigation with React Router
+- Custom scroll-triggered animations (custom React hook)
+- Interactive FAQ accordion with smooth expand/collapse
+- Integrated appointment scheduling via Calendly
+- Responsive, conversion-focused UI with custom SVG graphics
+- Sections: Hero, Stats, Services, About, Free Audit CTA, Contact, FAQ
 
-## React Compiler
+## Tech Stack
+- React
+- React Router
+- Vite
+- Custom Hooks (Intersection Observer based scroll animations)
+- CSS
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## What I Built
+Designed and developed the full site structure, page routing, custom scroll-animation hook, interactive FAQ system, and responsive layout across all sections.
